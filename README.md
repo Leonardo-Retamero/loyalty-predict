@@ -4,5 +4,7 @@ Projeto de Ciência de Dados desenvolvido com o objetivo de analisar o comportam
 
 A partir da extração, tratamento e análise dos dados, o projeto busca compreender o ciclo de vida dos usuários, identificar diferentes perfis de comportamento e desenvolver modelos de Machine Learning capazes de prever variações no engajamento e a fidelidade do usuário com a plataforma.
 
+O projeto aborda conceitos e técnicas de análise de dados, engenharia de atributos (Feature Engineering), estatística e aprendizado de máquina, explorando como os dados podem auxiliar na identificação de oportunidades de retenção e fidelização de usuários.
+
 ### [Fonte de Dados: Sistema de Pontos](https://www.kaggle.com/datasets/teocalvo/teomewhy-loyalty-system)
 ### [Fonte de Dados: Plataforma de Cursos](https://www.kaggle.com/datasets/teocalvo/teomewhy-education-platform)
