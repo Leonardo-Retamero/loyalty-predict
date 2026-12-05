@@ -1,4 +1,6 @@
 # Loyalty Predict
 
+Projeto de Ciência de Dados desenvolvido com o objetivo de analisar o comportamento dos usuários do sistema de pontos e plataforma de cursos do Téo Me Why, identificando padrões de consumo, níveis de engajamento e possíveis mudanças no relacionamento com a plataforma.
+
 ### [Fonte de Dados: Sistema de Pontos](https://www.kaggle.com/datasets/teocalvo/teomewhy-loyalty-system)
 ### [Fonte de Dados: Plataforma de Cursos](https://www.kaggle.com/datasets/teocalvo/teomewhy-education-platform)
