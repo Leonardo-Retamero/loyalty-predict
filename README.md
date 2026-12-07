@@ -105,5 +105,7 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 - Quais cursos o usuário iniciou e quais concluiu.
 - Quantos dias se passaram desde a última interação do usuário com as plataformas educacionais.
 - Quais cursos apresentam a maior quantidade de usuários concluintes.
+- Quais cursos apresentam os maiores percentuais de conclusão.
+- Qual é o nível atual das habilidades dos usuários em relação à senioridade esperada para cada competência.
 
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
