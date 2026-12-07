@@ -97,7 +97,9 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 - Qual é a proporção de tempo que o usuário permaneceu em cada estágio do ciclo de vida.
 - Como a frequência atual do usuário se compara à frequência média dos usuários pertencentes ao mesmo estágio do ciclo de vida.
 
+### 6. Educação e desenvolvimento de habilidades
 
+- Quantos cursos o usuário concluiu na plataforma.
 
 
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
