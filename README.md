@@ -37,6 +37,28 @@ A classificação permite acompanhar a evolução dos usuários, identificar pos
 
 ---
 
+### Segmentação por frequência e pontuação
+
+Além do ciclo de vida, a consulta também realiza uma segmentação dos usuários considerando a frequência de ativação e a quantidade de pontos positivos acumulados nos últimos 28 dias.
+
+Essa classificação gera sete clusters:
+
+### Clusters de Frequência e Pontuação
+
+| Cluster | Frequência (dias ativos) | Pontos positivos | Interpretação |
+|---|---|---|---|
+| **00 - Lurker** | Menos de 5 | Sem requisito mínimo | Usuário com baixa frequência de atividade. |
+| **01 - Preguiçoso** | Até 10 | Abaixo de 750 | Usuário com baixa frequência e baixo acúmulo de pontos. |
+| **11 - Indeciso** | Até 10 | De 750 a 1.499 | Usuário com menor frequência, mas com acúmulo intermediário de pontos. |
+| **12 - Hyper** | Até 10 | A partir de 1.500 | Usuário com menor frequência, mas elevado acúmulo de pontos. |
+| **20 - Potencial** | Mais de 10 | Abaixo de 750 | Usuário com alta frequência de atividade, mas menor acúmulo de pontos. |
+| **21 - Esforçado** | Mais de 10 | De 750 a 1.499 | Usuário com alta frequência e acúmulo intermediário de pontos. |
+| **22 - Eficiente** | Mais de 10 | A partir de 1.500 | Usuário com alta frequência e elevado acúmulo de pontos. |
+
+A segmentação permite analisar diferentes combinações entre frequência de atividade e acúmulo de pontos, identificando perfis distintos de comportamento dos usuários.
+
+---
+
 ### Perguntas de Negócio
 
 A etapa de engenharia de atributos tem como objetivo transformar os dados transacionais em variáveis que permitam compreender o comportamento dos usuários, identificar padrões de engajamento e acompanhar sua evolução ao longo do tempo. As features foram desenvolvidas considerando diferentes janelas temporais: últimos 7, 14, 28 e 56 dias, além do histórico completo do usuário.
