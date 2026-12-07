@@ -101,5 +101,7 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 
 - Quantos cursos o usuário concluiu na plataforma.
 - Quantos cursos foram iniciados, mas ainda não concluídos.
+- Qual é o percentual de conclusão de cada curso.
+- Quais cursos o usuário iniciou e quais concluiu.
 
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
