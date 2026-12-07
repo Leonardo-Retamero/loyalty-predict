@@ -34,3 +34,9 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 - Qual é o intervalo médio, em dias, entre suas ativações.
 - Em quais períodos do dia o usuário concentra suas transações.
 - Qual é a distribuição percentual das transações entre manhã, tarde e noite.
+
+### 4. Preferências de consumo
+
+- Quais tipos de produtos e funcionalidades o usuário mais utiliza.
+- Qual é a participação de cada categoria de produto no histórico de transações.
+- Qual é a proporção de transações relacionadas a funcionalidades como ChatMessage, Airflow Lover, RPG e Churn Model.
