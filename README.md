@@ -14,3 +14,8 @@ O projeto aborda conceitos e técnicas de análise de dados, engenharia de atrib
 ### Perguntas de Negócio
 
 A etapa de engenharia de atributos tem como objetivo transformar os dados transacionais em variáveis que permitam compreender o comportamento dos usuários, identificar padrões de engajamento e acompanhar sua evolução ao longo do tempo. As features foram desenvolvidas considerando diferentes janelas temporais: últimos 7, 14, 28 e 56 dias, além do histórico completo do usuário.
+
+### 1. Frequência e atividade
+
+- Quantas transações por dia o usuário realizou.
+- Quantidade de dias ativos por usuário.
