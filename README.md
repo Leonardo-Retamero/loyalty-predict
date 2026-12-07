@@ -27,3 +27,10 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 
 - Quantidade de pontos dos usuários (positivo, negativo e saldo).
 - Como evoluiu a movimentação de pontos nas diferentes janelas temporais.
+
+### 3. Engajamento e comportamento de acesso
+
+- Quantas horas o usuário permaneceu ativo na plataforma.
+- Qual é o intervalo médio, em dias, entre suas ativações.
+- Em quais períodos do dia o usuário concentra suas transações.
+- Qual é a distribuição percentual das transações entre manhã, tarde e noite.
