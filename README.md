@@ -41,4 +41,11 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 - Qual é a participação de cada categoria de produto no histórico de transações.
 - Qual é a proporção de transações relacionadas a funcionalidades como ChatMessage, Airflow Lover, RPG e Churn Model.
 
+### 5. Ciclo de vida e evolução dos usuários
+
+- O usuário já passou pelo estágio Zumbi em algum momento do seu histórico.
+
+
+
+
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
