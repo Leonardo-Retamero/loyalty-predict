@@ -22,3 +22,8 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 - Quantidade de transações dos usuários por período do dia (manhã, tarde e noite).
 - Percentual de dias ativos nos últimos 28 dias (ativação no MAU).
 - Há quanto tempo o usuário está presente na base.
+
+### 2. Pontuação e movimentação
+
+- Quantidade de pontos dos usuários (positivo, negativo e saldo).
+- Como evoluiu a movimentação de pontos nas diferentes janelas temporais.
