@@ -100,6 +100,6 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 ### 6. Educação e desenvolvimento de habilidades
 
 - Quantos cursos o usuário concluiu na plataforma.
-
+- Quantos cursos foram iniciados, mas ainda não concluídos.
 
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
