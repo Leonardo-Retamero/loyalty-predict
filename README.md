@@ -44,6 +44,10 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 ### 5. Ciclo de vida e evolução dos usuários
 
 - O usuário já passou pelo estágio Zumbi em algum momento do seu histórico.
+- Qual era o estágio do ciclo de vida do usuário há 28 dias.
+- Qual é o estágio atual do ciclo de vida do usuário.
+- Qual é a proporção de tempo que o usuário permaneceu em cada estágio do ciclo de vida.
+- Como a frequência atual do usuário se compara à frequência média dos usuários pertencentes ao mesmo estágio do ciclo de vida.
 
 
 
