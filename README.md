@@ -25,7 +25,7 @@ A partir dessas métricas, os usuários são classificados em sete estágios:
 
 | Ciclo de vida | Critério | Descrição |
 |---|---|---|
-| **01 - Curioso** | Idade ≤ 7 dias | Usuário com pouco tempo de base, ainda nos primeiros dias de interação com a plataforma. |
+| **01 - Novato** | Idade ≤ 7 dias | Usuário com pouco tempo de base, ainda nos primeiros dias de interação com a plataforma. |
 | **02 - Fiel** | Recência ≤ 7 dias e intervalo entre as duas últimas ativações ≤ 14 dias | Usuário que apresenta atividade recente e recorrência nas interações. |
 | **02 - Reconquistado** | Recência ≤ 7 dias e intervalo entre as duas últimas ativações entre 15 e 27 dias | Usuário que voltou a interagir após um período maior de inatividade. |
 | **02 - Reborn** | Recência ≤ 7 dias e intervalo entre as duas últimas ativações > 27 dias | Usuário que retornou à plataforma após um longo período sem atividade. |
