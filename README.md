@@ -48,7 +48,7 @@ Essa classificação gera sete clusters:
 | Cluster | Frequência (dias ativos) | Pontos positivos | Interpretação |
 |---|---|---|---|
 | **00 - Observador** | Menos de 5 | Sem requisito mínimo | Usuário com baixa frequência de atividade. |
-| **01 - Preguiçoso** | Até 10 | Abaixo de 750 | Usuário com baixa frequência e baixo acúmulo de pontos. |
+| **01 - Irregular** | Até 10 | Abaixo de 750 | Usuário com baixa frequência e baixo acúmulo de pontos. |
 | **11 - Indeciso** | Até 10 | De 750 a 1.499 | Usuário com menor frequência, mas com acúmulo intermediário de pontos. |
 | **12 - Hyper** | Até 10 | A partir de 1.500 | Usuário com menor frequência, mas elevado acúmulo de pontos. |
 | **20 - Potencial** | Mais de 10 | Abaixo de 750 | Usuário com alta frequência de atividade, mas menor acúmulo de pontos. |
