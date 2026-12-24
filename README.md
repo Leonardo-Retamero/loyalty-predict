@@ -30,7 +30,7 @@ A partir dessas métricas, os usuários são classificados em sete estágios:
 | **02 - Reconquistado** | Recência ≤ 7 dias e intervalo entre as duas últimas ativações entre 15 e 27 dias | Usuário que voltou a interagir após um período maior de inatividade. |
 | **02 - Renascido** | Recência ≤ 7 dias e intervalo entre as duas últimas ativações > 27 dias | Usuário que retornou à plataforma após um longo período sem atividade. |
 | **03 - Turista** | Recência entre 8 e 14 dias | Usuário que está há alguns dias sem realizar transações, indicando uma possível redução no engajamento. |
-| **04 - Desencantada** | Recência entre 15 e 28 dias | Usuário com um período maior de inatividade, indicando um possível afastamento da plataforma. |
+| **04 - Afastado** | Recência entre 15 e 28 dias | Usuário com um período maior de inatividade, indicando um possível afastamento da plataforma. |
 | **05 - Zumbi** | Recência > 28 dias | Usuário que apresenta um longo período sem realizar transações, caracterizando um nível elevado de inatividade. |
 
 A classificação permite acompanhar a evolução dos usuários, identificar possíveis sinais de perda de engajamento e reconhecer aqueles que retornaram à plataforma após períodos de inatividade.
