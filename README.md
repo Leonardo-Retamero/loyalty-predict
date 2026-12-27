@@ -111,3 +111,7 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
 
 ### Principais insights
+
+### 1. Previsão de fidelização — Machine Learning
+
+> 178 clientes apresentaram probabilidade superior a 50% de fidelização, segundo o modelo de Machine Learning.
