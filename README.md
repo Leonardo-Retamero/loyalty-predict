@@ -124,4 +124,4 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 
 > A média de atividade acumulada é de aproximadamente 12 horas por cliente.
 
-### 
+> Os clientes possuem, em média, 352,88 dias de cadastro na plataforma, indicando o tempo médio de permanência na base.
