@@ -117,3 +117,11 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 > 178 clientes apresentaram probabilidade superior a 50% de fidelização, segundo o modelo de Machine Learning.
 
 > A probabilidade média estimada pelo modelo foi de 29,71%, considerando os clientes analisados.
+
+### 2. Comportamento dos clientes
+
+> Os clientes apresentam um intervalo médio de 19,81 dias entre transações.
+
+> A média de atividade acumulada é de aproximadamente 12 horas por cliente.
+
+### 
