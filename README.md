@@ -109,3 +109,5 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 - Qual é o nível atual das habilidades dos usuários em relação à senioridade esperada para cada competência.
 
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
+
+### Principais insights
