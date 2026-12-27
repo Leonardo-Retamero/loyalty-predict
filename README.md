@@ -115,3 +115,5 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 ### 1. Previsão de fidelização — Machine Learning
 
 > 178 clientes apresentaram probabilidade superior a 50% de fidelização, segundo o modelo de Machine Learning.
+
+> A probabilidade média estimada pelo modelo foi de 29,71%, considerando os clientes analisados.
