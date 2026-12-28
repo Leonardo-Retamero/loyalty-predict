@@ -110,6 +110,8 @@ A etapa de engenharia de atributos tem como objetivo transformar os dados transa
 
 Essas variáveis permitem construir uma visão comportamental dos usuários, servindo como base para análises de segmentação, identificação de padrões de engajamento e desenvolvimento de modelos preditivos.
 
+---
+
 ### Principais insights
 
 ### 1. Previsão de fidelização — Machine Learning
@@ -133,3 +135,9 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 > Em seguida, aparecem os segmentos FIEL (211) e AFASTADO (150), representando, respectivamente, clientes ativos e clientes que apresentam sinais de afastamento da plataforma devido ao período de inatividade.
 
 > Os segmentos RECONQUISTADO (24) e RENASCIDO (52) representam clientes que voltaram a realizar transações após períodos de inatividade.
+
+### 4. Cursos e engajamento
+
+> Os cursos github-2025 (193 conclusões) e python-2025 (120 conclusões) lideram o ranking de cursos completos, indicando maior volume de conclusões nesses conteúdos.
+
+> Aproximadamente 50,92% dos cursos iniciados foram concluídos, enquanto a outra parcela não chegou à conclusão.
