@@ -147,3 +147,9 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 > O período da manhã concentra aproximadamente 87,04% das transações, sendo o período de maior atividade dos clientes.
 
 > O período da Noite representa 10,20% e tarde 2,77%, demonstrando uma concentração expressiva das transações no período da manhã.
+
+### 6. Segmentação comportamental
+
+> O cluster OBSERVADOR (681 clientes) representa o maior grupo, formado por usuários com baixa frequência de atividade.
+
+> Logo em seguida aparece o cluster ESFORÇADO (647 clientes), composto por usuários com maior frequência de atividade e acúmulo intermediário de pontos.
