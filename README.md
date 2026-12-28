@@ -141,3 +141,9 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 > Os cursos github-2025 (193 conclusões) e python-2025 (120 conclusões) lideram o ranking de cursos completos, indicando maior volume de conclusões nesses conteúdos.
 
 > Aproximadamente 50,92% dos cursos iniciados foram concluídos, enquanto a outra parcela não chegou à conclusão.
+
+### 5. Padrões de transação
+
+> O período da manhã concentra aproximadamente 87,04% das transações, sendo o período de maior atividade dos clientes.
+
+> O período da Noite representa 10,20% e tarde 2,77%, demonstrando uma concentração expressiva das transações no período da manhã.
