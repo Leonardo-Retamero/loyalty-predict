@@ -125,3 +125,7 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 > A média de atividade acumulada é de aproximadamente 12 horas por cliente.
 
 > Os clientes possuem, em média, 352,88 dias de cadastro na plataforma, indicando o tempo médio de permanência na base.
+
+### 3. Ciclo de vida dos clientes
+
+> O segmento ZUMBI concentra a maior quantidade de clientes, com 2.634 registros. Esse grupo representa usuários com mais de 28 dias sem realizar transações, indicando um possível problema de retenção.
