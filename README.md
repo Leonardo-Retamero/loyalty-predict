@@ -131,3 +131,5 @@ Essas variáveis permitem construir uma visão comportamental dos usuários, ser
 > O segmento ZUMBI concentra a maior quantidade de clientes, com 2.634 registros. Esse grupo representa usuários com mais de 28 dias sem realizar transações, indicando um possível problema de retenção.
 
 > Em seguida, aparecem os segmentos FIEL (211) e AFASTADO (150), representando, respectivamente, clientes ativos e clientes que apresentam sinais de afastamento da plataforma devido ao período de inatividade.
+
+> Os segmentos RECONQUISTADO (24) e RENASCIDO (52) representam clientes que voltaram a realizar transações após períodos de inatividade.
